@@ -24,7 +24,7 @@ annotations:
     - name: krci-audit
       image: epamedp/krci-audit:0.2.0
     - name: kube-audit-rest
-      image: ghcr.io/richardoc/kube-audit-rest:ad68f71978e8cd610b5b06769fab301cf9ee74d0-distroless@sha256:2444c1207156681c4ed04e7bb02662820c9bfb31b50e8fe5b0112b3f8f577d42
+      image: ghcr.io/richardoc/kube-audit-rest:1.0.33-distroless@sha256:d7705c9a2f81408877621f84192c0a15ea8821afbb1d5acbf3331493736392ec
     - name: vector
       image: docker.io/timberio/vector:0.56.0-distroless-static
     - name: postgres

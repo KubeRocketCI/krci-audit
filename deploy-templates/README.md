@@ -53,7 +53,7 @@ A Helm chart for krci-audit — platform-agnostic Kubernetes admission audit cap
 | image | object | `{"pullPolicy":"IfNotPresent","repository":"epamedp/krci-audit","tag":""}` | krci-audit app image: one image ships both binaries (krci-audit-migrate, krci-audit-api); the migration Job and read API Deployment select which one runs via `command`. Top-level (not under `images`) because this is the image the CD Pipeline Operator builds and promotes — it overrides Argo CD Helm parameters image.repository/image.tag/image.digest by convention (see edp-cd-pipeline-operator), so this chart must expose them at this exact path. |
 | image.tag | string | `""` | defaults to .Chart.AppVersion |
 | imagePullSecrets | list | `[]` |  |
-| images.kubeAuditRest | object | `{"pullPolicy":"IfNotPresent","repository":"ghcr.io/richardoc/kube-audit-rest","tag":"ad68f71978e8cd610b5b06769fab301cf9ee74d0-distroless@sha256:2444c1207156681c4ed04e7bb02662820c9bfb31b50e8fe5b0112b3f8f577d42"}` | kube-audit-rest: the ValidatingWebhook that logs the raw AdmissionReview. Pin by digest. |
+| images.kubeAuditRest | object | `{"pullPolicy":"IfNotPresent","repository":"ghcr.io/richardoc/kube-audit-rest","tag":"1.0.33-distroless@sha256:d7705c9a2f81408877621f84192c0a15ea8821afbb1d5acbf3331493736392ec"}` | kube-audit-rest: the ValidatingWebhook that logs the raw AdmissionReview. Pin by digest. |
 | images.vector | object | `{"pullPolicy":"IfNotPresent","repository":"docker.io/timberio/vector","tag":"0.56.0-distroless-static"}` | Vector: tails the log and writes to Postgres. >=0.46 for the postgres sink; >=0.53 for TLS. |
 | migration | object | `{"enabled":true}` | Schema migration Job (Helm hook on install/upgrade). |
 | nameOverride | string | `"krci-audit"` |  |
