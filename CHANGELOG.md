@@ -6,6 +6,21 @@
 - Update current development version
 
 
+<a name="v0.3.0"></a>
+## [v0.3.0] - 2026-12-17
+### Bug Fixes
+
+- Retry signature and Rekor lookups in the release workflow
+- Bump kube-audit-rest to 1.0.33-distroless
+
+### Routine
+
+- Bump Go to 1.27.3
+- Bump Go to 1.26.9
+- Update current development version
+- Update current development version
+
+
 <a name="v0.2.0"></a>
 ## [v0.2.0] - 2026-09-23
 ### Features
@@ -42,5 +57,6 @@
 - Align CI pipelines
 
 
-[Unreleased]: https://github.com/KubeRocketCI/krci-audit/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/KubeRocketCI/krci-audit/compare/v0.3.0...HEAD
+[v0.3.0]: https://github.com/KubeRocketCI/krci-audit/compare/v0.2.0...v0.3.0
 [v0.2.0]: https://github.com/KubeRocketCI/krci-audit/compare/v0.1.0...v0.2.0
